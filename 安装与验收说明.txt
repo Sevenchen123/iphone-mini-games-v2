@@ -1,0 +1,11 @@
+iPhone 小游戏中心 V2.0
+
+功能：12款游戏、每日任务、15枚成就、玩家等级、7日统计、CSV导出、JSON备份/恢复、离线缓存。
+
+部署：将本文件夹中的 index.html、manifest.webmanifest、sw.js、icon.svg 上传到 GitHub 仓库根目录。GitHub Pages 设置 main / (root)。
+
+iPhone安装：Safari打开GitHub Pages网址 -> 共享 -> 添加到主屏幕 -> 作为网页App打开 -> 添加。
+
+升级：如手机仍显示旧版，删除旧主屏幕图标，在Safari打开新网址并刷新，再重新添加。V2使用新的本地数据前缀，不会读取V1纪录。
+
+备份：设置/统计页面可导出CSV和完整JSON。恢复时选择JSON文件。
